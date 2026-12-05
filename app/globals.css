@@ -201,7 +201,7 @@ img {
   border-radius: 50%;
   background: var(--bg);
   color: var(--fg-dim);
-  font: italic 500 0.62rem/1 var(--serif);
+  font: 500 0.6rem/1 var(--sans);
   cursor: pointer;
   transition: border-color 0.3s var(--ease), color 0.3s var(--ease);
 }
