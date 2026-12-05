@@ -4,6 +4,7 @@ import Footer, { EMAIL } from "./footer";
 import Masthead from "./masthead";
 import Globe from "./globe";
 import HashScroll from "./hash-scroll";
+import ReferralNote from "./referral-note";
 
 // The whole site is this one page: the globe, the photos, About, then
 // Contact. The About and Contact links in the masthead scroll down to them.
@@ -37,9 +38,7 @@ export default function Home() {
         <div className="hero-globe">
           <Globe />
         </div>
-        <p className="hero-note rise" style={{ "--d": "0.7s" }}>
-          New clients by referral only
-        </p>
+        <ReferralNote />
       </section>
 
       <section className="gallery" aria-label="Destinations">
