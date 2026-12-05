@@ -1,61 +1,68 @@
 import Image from "next/image";
 import Reveal from "./reveal";
 import Footer, { EMAIL } from "./footer";
+import Masthead from "./masthead";
+import Globe from "./globe";
+import HashScroll from "./hash-scroll";
+import ReferralNote from "./referral-note";
 
-// Each photo appears once. Photos are grouped into rows; within a row every
-// tile shares one height and its width follows `ratio` (width / height), so
-// each row fills the gallery edge to edge. `pos` sets the crop focus.
-const rows = [
-  [
-    { src: "/lake-village.jpg", ratio: 4 / 5, alt: "Lakeside village seen from a boat" },
-    { src: "/cabo-beach.jpg", ratio: 4 / 3, alt: "Beach at Montage Los Cabos" },
-    { src: "/ritz-paris.jpg", ratio: 4 / 5, alt: "Ritz Paris lobby corridor" },
-  ],
-  [
-    { src: "/alpine-trail.jpg", ratio: 3 / 2, pos: "50% 55%", alt: "Alpine trail past stone huts beneath snowy peaks" },
-    { src: "/bay-terrace.jpg", ratio: 4 / 5, pos: "50% 60%", alt: "Terrace overlooking a misty bay at dawn" },
-  ],
-  [
-    { src: "/spa-pool.jpg", ratio: 4 / 5, alt: "Softly lit indoor pool lined with cabanas" },
-    { src: "/elephant.jpg", ratio: 1, pos: "50% 55%", alt: "Elephant walking across a green meadow" },
-    { src: "/hotel-dubrovnik.jpg", ratio: 4 / 5, alt: "Terrace table overlooking the sea at Hotel Dubrovnik" },
-  ],
-  [
-    { src: "/bulgari-tokyo.jpg", ratio: 4 / 5, pos: "50% 45%", alt: "Tokyo skyline from a guest room at Bulgari Tokyo" },
-    { src: "/beach-club.jpg", ratio: 3 / 2, pos: "50% 72%", alt: "Beach club with white umbrellas beside a pool" },
-  ],
+// The whole site is this one page: the globe, the photos, About, then
+// Contact. The About and Contact links in the masthead scroll down to them.
+
+// Full-bleed photos, one after another, each with a small caption set to the
+// right. On wider screens they pair up two to a row. `pos` sets the crop focus.
+const photos = [
+  { src: "/ritz-paris.jpg", label: "Paris", alt: "Ritz Paris lobby corridor" },
+  { src: "/cabo-beach.jpg", label: "Los Cabos", alt: "Beach at Montage Los Cabos" },
+  { src: "/bulgari-tokyo.jpg", label: "Tokyo", pos: "50% 45%", alt: "Tokyo skyline from a guest room at Bulgari Tokyo" },
+  { src: "/hotel-dubrovnik.jpg", label: "Dubrovnik", alt: "Terrace table overlooking the sea at Hotel Dubrovnik" },
+  { src: "/alpine-trail.jpg", label: "Mountains", pos: "50% 55%", alt: "Alpine trail past stone huts beneath snowy peaks" },
+  { src: "/lake-village.jpg", label: "Lakes", alt: "Lakeside village seen from a boat" },
+  { src: "/elephant.jpg", label: "Safari", pos: "50% 55%", alt: "Elephant walking across a green meadow" },
+  { src: "/spa-pool.jpg", label: "Wellness", alt: "Softly lit indoor pool lined with cabanas" },
+  { src: "/bay-terrace.jpg", label: "Coast", pos: "50% 60%", alt: "Terrace overlooking a misty bay at dawn" },
+  { src: "/beach-club.jpg", label: "Beach Clubs", pos: "50% 72%", alt: "Beach club with white umbrellas beside a pool" },
 ];
 
 export default function Home() {
   return (
-    <main>
-      <section className="card" aria-label="Contact card">
-        <div className="card-body">
-          <h1 className="card-name rise" style={{ "--d": "0.2s" }}>
-            Troy Shay
-          </h1>
-          <p className="card-title rise" style={{ "--d": "0.4s" }}>
-            Luxury Travel Concierge
+    <main id="top">
+      <section className="hero" aria-label="SHAY">
+        <Masthead>
+          <p className="masthead-summary rise" style={{ "--d": "0.35s" }}>
+            A full-service travel concierge. Every trip is planned from
+            scratch around how you like to travel, and someone looks out for
+            you from the first idea to the moment you’re home.
           </p>
-          <p className="card-note rise" style={{ "--d": "0.5s" }}>
-            We currently welcome new clients by referral only.
-            <br />
-            Thank you for your understanding.
-          </p>
-          <p className="card-contact rise" style={{ "--d": "0.7s" }}>
-            <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
-          </p>
+        </Masthead>
+        <div className="hero-globe">
+          <Globe />
         </div>
-
-        <a className="learn-more rise" style={{ "--d": "1.3s" }} href="#about">
-          <span>Learn more</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="m6 9 6 6 6-6" />
-          </svg>
-        </a>
+        <ReferralNote />
       </section>
 
-      <section id="about" className="about">
+      <section className="gallery" aria-label="Destinations">
+        {photos.map((p) => (
+          <Reveal as="figure" key={p.src} className="gallery-item">
+            <div className="gallery-frame">
+              <Image
+                src={p.src}
+                alt={p.alt}
+                fill
+                sizes="(min-width: 900px) 50vw, 100vw"
+                quality={80}
+                style={{ objectPosition: p.pos || "50% 50%" }}
+              />
+            </div>
+            <figcaption>{p.label}</figcaption>
+          </Reveal>
+        ))}
+      </section>
+
+      <section id="about" className="about" aria-labelledby="about-title">
+        <Reveal as="h2" id="about-title" className="section-label">
+          About
+        </Reveal>
         <Reveal className="about-byline">
           <div className="about-portrait">
             <Image
@@ -68,8 +75,8 @@ export default function Home() {
             />
           </div>
           <div>
-            <h2 className="about-name">Troy Shay</h2>
-            <p className="about-role">Founder, Troy Shay Travel</p>
+            <p className="about-name">Troy Shay</p>
+            <p className="about-role">Founder, SHAY</p>
           </div>
         </Reveal>
         <Reveal as="blockquote" className="about-quote">
@@ -82,9 +89,8 @@ export default function Home() {
           Tailored to You
         </Reveal>
         <Reveal as="p" className="about-text">
-          Troy Shay Travel is a full-service travel concierge. Clients travel
-          differently, so every trip is planned from scratch, never from a
-          template.
+          SHAY is a full-service travel concierge. Clients travel differently,
+          so every trip is planned from scratch, never from a template.
         </Reveal>
         <Reveal as="p" className="about-text">
           Before anything is booked, we learn how you like to travel: the pace,
@@ -108,32 +114,20 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section className="gallery" aria-label="Gallery">
-        {rows.map((row, r) => (
-          <div key={r} className="gallery-row">
-            {row.map((p, i) => (
-              <Reveal
-                as="figure"
-                key={p.src}
-                className="gallery-item"
-                delay={i * 0.08}
-                style={{ "--r": p.ratio }}
-              >
-                <Image
-                  src={p.src}
-                  alt={p.alt}
-                  fill
-                  sizes="(min-width: 1100px) 640px, 60vw"
-                  quality={80}
-                  style={{ objectPosition: p.pos || "50% 50%" }}
-                />
-              </Reveal>
-            ))}
-          </div>
-        ))}
+      <section id="contact" className="contact" aria-labelledby="contact-title">
+        <Reveal as="h2" id="contact-title" className="section-label">
+          Contact
+        </Reveal>
+        <Reveal>
+          <a className="contact-email" href={`mailto:${EMAIL}`}>
+            {EMAIL}
+          </a>
+          <p className="contact-fine">Available 7 days a week, 24/7</p>
+        </Reveal>
       </section>
 
       <Footer />
+      <HashScroll />
     </main>
   );
 }
