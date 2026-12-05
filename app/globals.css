@@ -299,7 +299,7 @@ img {
 
 .about {
   max-width: 560px;
-  padding: 96px var(--gutter);
+  padding: 96px var(--gutter) 72px;
 }
 
 .about-byline {
@@ -378,18 +378,14 @@ img {
 @media (min-width: 900px) {
   .about {
     max-width: calc(560px + max(var(--gutter), 8vw));
-    padding: 140px 0 140px max(var(--gutter), 8vw);
+    padding: 140px 0 96px max(var(--gutter), 8vw);
   }
 }
 
 /* ─── Contact ──────────────────────────────────────────── */
 
 .contact {
-  min-height: 56svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 96px var(--gutter);
+  padding: 56px var(--gutter) 64px;
   border-top: 1px solid var(--line);
 }
 
@@ -417,13 +413,12 @@ img {
 
 @media (min-width: 900px) {
   .contact {
-    padding: 140px max(var(--gutter), 8vw);
+    padding: 80px max(var(--gutter), 8vw) 96px;
   }
+}
 
-  .footer {
-    padding-left: max(var(--gutter), 8vw);
-    padding-right: max(var(--gutter), 8vw);
-  }
+.contact .section-label {
+  margin-bottom: 24px;
 }
 
 /* ─── Footer ───────────────────────────────────────────── */
@@ -439,6 +434,13 @@ img {
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--fg-faint);
+}
+
+@media (min-width: 900px) {
+  .footer {
+    padding-left: max(var(--gutter), 8vw);
+    padding-right: max(var(--gutter), 8vw);
+  }
 }
 
 .footer a {
