@@ -154,10 +154,10 @@ img {
 
 /* The globe's size and how far it bleeds past the bottom-right corner. */
 .hero-globe {
-  --size: min(108vw, 56svh);
+  --size: min(124vw, 64svh);
   position: absolute;
   right: calc(var(--size) * -0.22);
-  bottom: calc(var(--size) * 0.02);
+  bottom: calc(var(--size) * -0.06);
   width: var(--size);
   aspect-ratio: 1;
   z-index: 1;
@@ -247,7 +247,7 @@ img {
   }
 
   .hero-globe {
-    --size: min(66vw, 108svh);
+    --size: min(74vw, 120svh);
     right: calc(var(--size) * -0.12);
     bottom: calc(var(--size) * -0.12);
   }
