@@ -459,7 +459,7 @@ img {
 
 .contact-email {
   display: inline-block;
-  font-size: clamp(1.25rem, 6.4vw, 2.4rem);
+  font-size: 1.05rem; /* same step as the About quote */
   font-weight: 400;
   border-bottom: 1px solid var(--line-strong);
   padding-bottom: 4px;
@@ -471,8 +471,8 @@ img {
 }
 
 .contact-fine {
-  margin-top: 16px;
-  font-size: 0.64rem;
+  margin-top: 10px;
+  font-size: 0.72rem;
   text-transform: uppercase;
   color: var(--fg-faint);
 }
