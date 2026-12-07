@@ -150,12 +150,11 @@ img {
 }
 
 /* The globe's size and how far it bleeds past the bottom-right corner. */
-/* Centered left to right, near the bottom of the first screen. */
 .hero-globe {
-  --size: min(92vw, 50svh);
+  --size: min(124vw, 64svh);
   position: absolute;
-  left: calc(50% - var(--size) / 2);
-  bottom: max(56px, 6svh);
+  right: calc(var(--size) * -0.22);
+  bottom: calc(var(--size) * -0.06);
   width: var(--size);
   aspect-ratio: 1;
   z-index: 1;
@@ -248,8 +247,9 @@ img {
   }
 
   .hero-globe {
-    --size: min(52vw, 82svh);
-    bottom: calc(var(--size) * -0.08);
+    --size: min(74vw, 120svh);
+    right: calc(var(--size) * -0.12);
+    bottom: calc(var(--size) * -0.12);
   }
 }
 
