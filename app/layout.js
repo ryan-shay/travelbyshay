@@ -1,4 +1,4 @@
-import { EB_Garamond, Inter } from "next/font/google";
+import { EB_Garamond } from "next/font/google";
 import "./globals.css";
 
 // Partnership documents keep their Garamond.
@@ -9,12 +9,8 @@ const serif = EB_Garamond({
   display: "swap",
 });
 
-// Everything on the site: a neutral, Helvetica-like sans.
-const sans = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-});
+// The site itself uses the plain system sans (Helvetica, or Arial where
+// there's no Helvetica), set in globals.css. Nothing to download.
 
 const description =
   "SHAY, luxury travel concierge. Hotels, villas, yachts and private travel, handled personally.";
@@ -46,7 +42,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${sans.variable} ${serif.variable}`}>
+    <html lang="en" className={serif.variable}>
       <body>
         <noscript>
           <style>{`.reveal{opacity:1!important;transform:none!important;filter:none!important}`}</style>

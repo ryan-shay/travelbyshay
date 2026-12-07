@@ -10,7 +10,7 @@
   /* Photos are shown in black and white. Set to "none" for full color. */
   --photo-filter: grayscale(1) contrast(1.04);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --sans: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --serif: var(--font-serif), "EB Garamond", Garamond, Georgia, serif;
   --gutter: max(20px, env(safe-area-inset-left));
   --top: max(22px, env(safe-area-inset-top));
@@ -90,8 +90,7 @@ img {
 
 .masthead-name {
   font-size: 1.6rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-weight: 400;
   line-height: 1;
 }
 
@@ -103,14 +102,12 @@ img {
 
 .masthead-hero .masthead-name {
   font-size: clamp(3rem, 16vw, 6.5rem);
-  letter-spacing: -0.035em;
   margin-left: -0.04em; /* optically flush with the text below */
 }
 
 .masthead-tag {
   margin-top: 10px;
   font-size: 0.68rem;
-  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--fg-dim);
 }
@@ -125,7 +122,6 @@ img {
 .masthead-nav a {
   padding: 6px 0;
   font-size: 0.78rem;
-  letter-spacing: 0.2em;
   text-transform: uppercase;
   background: linear-gradient(currentColor, currentColor) no-repeat 0 calc(100% - 3px) / 0 1px;
   transition: background-size 0.5s var(--ease);
@@ -226,7 +222,6 @@ img {
 
 .hero-note-text {
   font-size: 0.54rem;
-  letter-spacing: 0.2em;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--fg-dim);
@@ -305,7 +300,6 @@ img {
 .gallery-item figcaption {
   padding-top: 10px;
   font-size: 0.6rem;
-  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--fg-dim);
 }
@@ -365,7 +359,6 @@ img {
   margin-bottom: 40px;
   font-size: 0.72rem;
   font-weight: 400;
-  letter-spacing: 0.26em;
   text-transform: uppercase;
   color: var(--fg-dim);
 }
@@ -400,7 +393,6 @@ img {
 .about-name {
   font-size: 0.95rem;
   font-weight: 400;
-  letter-spacing: 0.24em;
   text-transform: uppercase;
   line-height: 1.2;
 }
@@ -408,7 +400,6 @@ img {
 .about-role {
   margin-top: 6px;
   font-size: 0.72rem;
-  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--fg-dim);
 }
@@ -420,7 +411,6 @@ img {
 .about-quote p {
   font-size: 1.4rem;
   font-weight: 400;
-  letter-spacing: -0.01em;
   line-height: 1.4;
   text-wrap: balance;
 }
@@ -429,7 +419,6 @@ img {
   margin-top: 48px;
   font-size: 0.72rem;
   font-weight: 400;
-  letter-spacing: 0.26em;
   text-transform: uppercase;
   color: var(--fg-dim);
 }
@@ -444,7 +433,7 @@ img {
 
 .about-close {
   margin-top: 28px;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--fg);
 }
 
@@ -466,7 +455,6 @@ img {
   display: inline-block;
   font-size: clamp(1.25rem, 6.4vw, 2.4rem);
   font-weight: 400;
-  letter-spacing: -0.01em;
   border-bottom: 1px solid var(--line-strong);
   padding-bottom: 4px;
   transition: border-color 0.4s var(--ease);
@@ -479,7 +467,6 @@ img {
 .contact-fine {
   margin-top: 16px;
   font-size: 0.64rem;
-  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--fg-faint);
 }
@@ -504,7 +491,6 @@ img {
   padding: 48px var(--gutter) max(40px, calc(env(safe-area-inset-bottom) + 24px));
   border-top: 1px solid var(--line);
   font-size: 0.66rem;
-  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--fg-faint);
 }
@@ -519,7 +505,6 @@ img {
 .footer a {
   color: var(--fg);
   text-transform: none;
-  letter-spacing: 0.08em;
   font-size: 0.8rem;
   margin-bottom: 6px;
 }
