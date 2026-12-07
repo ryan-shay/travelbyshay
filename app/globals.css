@@ -121,8 +121,8 @@ img {
 }
 
 .masthead-nav a {
-  padding: 4px 0;
-  font-size: 0.78rem;
+  padding: 3px 0;
+  font-size: 0.68rem;
   text-transform: uppercase;
   background: linear-gradient(currentColor, currentColor) no-repeat 0 calc(100% - 3px) / 0 1px;
   transition: background-size 0.5s var(--ease);
