@@ -271,20 +271,27 @@ img {
   }
 }
 
-/* ─── Gallery: full-bleed, square-edged, captions right ── */
+/* ─── Gallery: hand-placed, side by side ───────────────
+   Each photo's columns, shape and drop come from page.js. */
 
 .gallery {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(6, 1fr);
+  column-gap: 12px;
+  row-gap: 13vw;
+  align-items: start;
+  padding: 18vw var(--gutter) 22vw;
 }
 
 .gallery-item {
   margin: 0;
+  grid-column: var(--m-col);
+  margin-top: var(--m-mt);
 }
 
 .gallery-frame {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: var(--m-ar);
   overflow: hidden;
   background: var(--photo-bg);
 }
@@ -296,20 +303,33 @@ img {
 }
 
 .gallery-item figcaption {
-  padding: 26px var(--gutter) 40px;
-  font-size: 0.82rem;
-  letter-spacing: 0.24em;
+  padding-top: 10px;
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  text-align: right;
+  color: var(--fg-dim);
 }
 
 @media (min-width: 900px) {
   .gallery {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 24px;
+    row-gap: 7vw;
+    padding: 10vw max(var(--gutter), 4vw) 12vw;
+  }
+
+  .gallery-item {
+    grid-column: var(--d-col);
+    margin-top: var(--d-mt);
   }
 
   .gallery-frame {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: var(--d-ar);
+  }
+
+  .gallery-item figcaption {
+    padding-top: 14px;
+    font-size: 0.66rem;
   }
 }
 
