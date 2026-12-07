@@ -103,7 +103,7 @@ img {
 /* Landing type stays close in size, like plain body text: the name is
    only a step larger, and grey does the rest of the ranking. */
 .masthead-hero .masthead-name {
-  font-size: 1.5rem;
+  font-size: 2rem;
 }
 
 .masthead-tag {
@@ -150,11 +150,12 @@ img {
 }
 
 /* The globe's size and how far it bleeds past the bottom-right corner. */
+/* Centered left to right, near the bottom of the first screen. */
 .hero-globe {
-  --size: min(124vw, 64svh);
+  --size: min(92vw, 50svh);
   position: absolute;
-  right: calc(var(--size) * -0.22);
-  bottom: calc(var(--size) * -0.06);
+  left: calc(50% - var(--size) / 2);
+  bottom: max(56px, 6svh);
   width: var(--size);
   aspect-ratio: 1;
   z-index: 1;
@@ -239,7 +240,7 @@ img {
 
 @media (min-width: 900px) {
   .masthead-hero .masthead-name {
-    font-size: 1.75rem;
+    font-size: 2.4rem;
   }
 
   .masthead-summary {
@@ -247,9 +248,8 @@ img {
   }
 
   .hero-globe {
-    --size: min(74vw, 120svh);
-    right: calc(var(--size) * -0.12);
-    bottom: calc(var(--size) * -0.12);
+    --size: min(52vw, 82svh);
+    bottom: calc(var(--size) * -0.08);
   }
 }
 
