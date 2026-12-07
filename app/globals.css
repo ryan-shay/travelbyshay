@@ -396,7 +396,7 @@ img {
 }
 
 .about-name {
-  font-size: 0.95rem;
+  font-size: 0.86rem;
   font-weight: 400;
   text-transform: uppercase;
   line-height: 1.2;
@@ -410,18 +410,18 @@ img {
 }
 
 .about-quote {
-  margin: 44px 0 0;
+  margin: 36px 0 0;
 }
 
 .about-quote p {
-  font-size: 1.4rem;
+  font-size: 1.05rem;
   font-weight: 400;
-  line-height: 1.4;
+  line-height: 1.45;
   text-wrap: balance;
 }
 
 .about-heading {
-  margin-top: 48px;
+  margin-top: 40px;
   font-size: 0.72rem;
   font-weight: 400;
   text-transform: uppercase;
@@ -430,14 +430,15 @@ img {
 
 .about-text,
 .about-close {
-  margin-top: 18px;
-  font-size: 1rem;
-  line-height: 1.75;
+  margin-top: 14px;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  max-width: 62ch;
   color: #2a2a2a;
 }
 
 .about-close {
-  margin-top: 28px;
+  margin-top: 22px;
   font-weight: 400;
   color: var(--fg);
 }
