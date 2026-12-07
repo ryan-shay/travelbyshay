@@ -100,14 +100,15 @@ img {
   padding-top: max(var(--top), 15svh);
 }
 
+/* Landing type stays close in size, like plain body text: the name is
+   only a step larger, and grey does the rest of the ranking. */
 .masthead-hero .masthead-name {
-  font-size: clamp(3rem, 16vw, 6.5rem);
-  margin-left: -0.04em; /* optically flush with the text below */
+  font-size: 1.5rem;
 }
 
 .masthead-tag {
-  margin-top: 10px;
-  font-size: 0.68rem;
+  margin-top: 8px;
+  font-size: 0.72rem;
   text-transform: uppercase;
   color: var(--fg-dim);
 }
@@ -116,11 +117,11 @@ img {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  margin-top: 24px;
+  margin-top: 20px;
 }
 
 .masthead-nav a {
-  padding: 6px 0;
+  padding: 4px 0;
   font-size: 0.78rem;
   text-transform: uppercase;
   background: linear-gradient(currentColor, currentColor) no-repeat 0 calc(100% - 3px) / 0 1px;
@@ -133,10 +134,10 @@ img {
 
 /* Short introduction under the title on the landing page. */
 .masthead-summary {
-  max-width: 34ch;
-  margin-top: 22px;
-  font-size: 0.98rem;
-  line-height: 1.6;
+  max-width: 38ch;
+  margin-top: 20px;
+  font-size: 0.86rem;
+  line-height: 1.55;
   color: #2a2a2a;
 }
 
@@ -237,8 +238,12 @@ img {
 }
 
 @media (min-width: 900px) {
+  .masthead-hero .masthead-name {
+    font-size: 1.75rem;
+  }
+
   .masthead-summary {
-    font-size: 1.05rem;
+    font-size: 0.9rem;
   }
 
   .hero-globe {
