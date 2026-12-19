@@ -32,15 +32,15 @@ const MONTAGE_ST_REGIS_LOGOS = {
 
 export const DEFAULT_PARTNER = {
   path: "/partnerships",
-  title: "Partnership Overview — Troy Shay Travel",
+  title: "Partnership Overview — Shay Travel",
   description:
-    "A partnership overview from Troy Shay Travel, a luxury travel concierge working by referral only.",
+    "A partnership overview from Shay Travel, a luxury travel concierge working by referral only.",
   tagline: "Exceptional travel for the clients you look after",
   hotelPartners: MONTAGE_ST_REGIS_LOGOS,
   letter: {
     salutation: "Dear Partner,",
     paragraphs: [
-      "Troy Shay Travel is a luxury travel concierge, and we work by referral only.",
+      "Shay Travel is a luxury travel concierge, and we work by referral only.",
       "Over the years I have built close friendships with the people behind some of the world’s finest hotels. Those relationships allow me to offer something personal to the guests you introduce, and I am glad to extend that to you and your clients.",
       "I am selective about the hotels I work with. Montage and the St. Regis Aspen are the two I have chosen, because they believe, as I do, that a stay should be built around the guest. This overview covers who we are, what we offer, and how we care for the people you trust us with.",
       "If it feels like a good fit once you have read through, I would welcome the chance to continue the conversation.",
@@ -104,9 +104,9 @@ export const DEFAULT_PARTNER = {
 export const PARTNERS = {
   "oscar-de-la-renta": {
     path: "/partnerships/oscar-de-la-renta",
-    title: "Partnership Overview for Oscar de la Renta Beverly Hills · Troy Shay Travel",
+    title: "Partnership Overview for Oscar de la Renta Beverly Hills · Shay Travel",
     description:
-      "A partnership overview prepared for Oscar de la Renta Beverly Hills by Troy Shay Travel, a luxury travel concierge working by referral only.",
+      "A partnership overview prepared for Oscar de la Renta Beverly Hills by Shay Travel, a luxury travel concierge working by referral only.",
     // Text for now; swap for logos once the files arrive.
     hotelPartners: {
       names: [
@@ -124,7 +124,7 @@ export const PARTNERS = {
       salutation: "Dear Sepideh and the Oscar de la Renta Beverly Hills Team,",
       paragraphs: [
         "Your brides trust you with one of the most important days of their lives. I would be honored to enhance this momentous event by offering a $1,000 credit toward a future stay with any of my preferred hotel partners, to be presented by your team as a gift to the brides you choose.",
-        "Troy Shay Travel is a luxury travel concierge, and our clients come to us by referral. Over the years I have built close friendships with the people behind some of the world’s finest hotels. Those relationships allow me to arrange something personal for each couple, from our first conversation to the moment they return home.",
+        "Shay Travel is a luxury travel concierge, and our clients come to us by referral. Over the years I have built close friendships with the people behind some of the world’s finest hotels. Those relationships allow me to arrange something personal for each couple, from our first conversation to the moment they return home.",
         "This overview shares who we are, what your brides receive, and how a honeymoon comes together. If it feels like a good fit, I would welcome the chance to continue the conversation.",
       ],
       closing: "Best,",
