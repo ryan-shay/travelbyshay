@@ -32,7 +32,7 @@ export default function Home() {
       <section className="card" aria-label="Contact card">
         <div className="card-body">
           <h1 className="card-name rise" style={{ "--d": "0.2s" }}>
-            Troy Shay
+            Shay
           </h1>
           <p className="card-title rise" style={{ "--d": "0.4s" }}>
             Luxury Travel Concierge
@@ -69,7 +69,7 @@ export default function Home() {
           </div>
           <div>
             <h2 className="about-name">Troy Shay</h2>
-            <p className="about-role">Founder, Troy Shay Travel</p>
+            <p className="about-role">Founder, Shay Travel</p>
           </div>
         </Reveal>
         <Reveal as="blockquote" className="about-quote">
@@ -82,7 +82,7 @@ export default function Home() {
           Tailored to You
         </Reveal>
         <Reveal as="p" className="about-text">
-          Troy Shay Travel is a full-service travel concierge. Clients travel
+          Shay Travel is a full-service travel concierge. Clients travel
           differently, so every trip is planned from scratch, never from a
           template.
         </Reveal>
