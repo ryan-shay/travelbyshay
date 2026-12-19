@@ -98,7 +98,7 @@ export default function PartnershipDoc({ partner }) {
         <p className="doc-signature">{letter.signature ?? "Troy Shay"}</p>
         {letter.role !== null && (
           <p className="doc-signature-role">
-            {letter.role ?? "Founder, Troy Shay Travel"}
+            {letter.role ?? "Founder, Shay Travel"}
           </p>
         )}
       </div>
@@ -111,7 +111,7 @@ export default function PartnershipDoc({ partner }) {
           <span className="doc-num">02</span>Who We Are
         </h2>
         <p>
-          Troy Shay Travel is a luxury travel concierge. We plan and book trips
+          Shay Travel is a luxury travel concierge. We plan and book trips
           worldwide for private families and corporate clients, and everything
           is handled by Troy Shay and his team.
         </p>
@@ -208,13 +208,13 @@ export default function PartnershipDoc({ partner }) {
         </h2>
         <address className="doc-address">
           <strong>Troy Shay</strong>
-          <span>Founder, Troy Shay Travel</span>
+          <span>Founder, Shay Travel</span>
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <a href={`https://${SITE}`}>{SITE}</a>
         </address>
       </section>
 
-      <p className="doc-colophon">© {year} Troy Shay Travel · Virtuoso Member</p>
+      <p className="doc-colophon">© {year} Shay Travel LLC · Virtuoso Member</p>
     </>,
   ];
 
@@ -233,7 +233,7 @@ export default function PartnershipDoc({ partner }) {
       <article className="doc">
         <div className="doc-sheet doc-sheet-cover">
           <header className="doc-cover">
-            <p className="doc-mark">Troy Shay Travel</p>
+            <p className="doc-mark">Shay Travel</p>
             <p className="doc-kicker">By Introduction</p>
             <h1 className="doc-title">Partnership Overview</h1>
             {partner.tagline && (
