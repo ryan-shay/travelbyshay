@@ -19,17 +19,17 @@ const text = Source_Serif_4({
 });
 
 const description =
-  "Troy Shay, luxury travel concierge. Hotels, villas, yachts and private travel, handled personally.";
+  "Shay, luxury travel concierge. Hotels, villas, yachts and private travel, handled personally.";
 
 // The link preview image is app/opengraph-image.png (and twitter-image.png).
 export const metadata = {
-  metadataBase: new URL("https://www.troyshaytravel.com"),
-  title: "Troy Shay — Luxury Travel Concierge",
+  metadataBase: new URL("https://www.shaytravel.com"),
+  title: "Shay — Luxury Travel Concierge",
   description,
   openGraph: {
     type: "website",
-    siteName: "Troy Shay Travel",
-    title: "Troy Shay — Luxury Travel Concierge",
+    siteName: "Shay Travel",
+    title: "Shay — Luxury Travel Concierge",
     description,
     url: "/",
   },
